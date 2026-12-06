@@ -11,6 +11,7 @@ iv. Given that i have accessed the website, when i click on the "Location" tab, 
 v. Given that i have accessed the website, when i click on the "Contact" tab, i should be redirected to the section that allows me to contact and message the hotel
 vi. Given that i have accessed the website, when i click on the "Admin" tab, i should redirected to the admin log in page
 
+
 2. As a user, i want to check to availability so i can confirm which rooms are available for the days i would like to book rooms
 
     **Acceptance criteria**
