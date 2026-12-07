@@ -35,14 +35,16 @@
     **Steps:** i. Click on the "Contact" tab
     **Expected Result:** user is redirected to a page section with the title "Send Us a Message"
 
-6. **TC - 01: Navigate to the rooms section of the website**
+6. **TC - 06: Navigate to the rooms section of the website**
     **Linked Story:** Story 1, Criterion 6
     **Pre-conditions:** Site is open on the homepage
     **Test Data:** N/A
     **Steps:** i. Click on the "Admin" tab
     **Expected Result:** user is redirected to the admin log in page
 
-7. 
+7. **TC - 07: Check available rooms where start date > end date**
+    **Linked Story:** Story 2. Criterion 1
+    **Pre-conditions:** Site is open on the homepage
 
 
 
