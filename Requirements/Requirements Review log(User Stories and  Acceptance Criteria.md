@@ -35,6 +35,8 @@ i. Should the system show an error when start date selected > end date? What err
     ii. Should a confirmation message also be sent through other channels(eg.sms, email)
     iii. What input fields exactly will be available for user to fill
     iv. Are all fields mandatory?
+    v. What fields will be mandatory?
+    vi. What is the indicator for mandatory fields?
 
 
 4.  As a user, i want to be able to book a hotel so that i can make reservation for my staying
@@ -89,4 +91,6 @@ i. Should the system show an error when start date selected > end date? What err
 
     **Open questions**
     i. Should the admin be able to see more details about the reservation rather than just the name, date and room number?
+
+    
 

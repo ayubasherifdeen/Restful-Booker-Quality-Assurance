@@ -5,7 +5,7 @@
     **Pre-conditions:** Site is open on the homepage
     **Test Data:** N/A
     **Steps:** i. Click on the "Rooms" tab
-    **Expected Result:** user is redirected to a page section with the title "Our Rooms"
+    **Expected Result:** user is redirected to a page section with the  "Our Rooms"
 
 2. **TC - 02: Navigate to the Booking section of the website**
     **Linked Story:** Story 1, Criterion 2
@@ -33,7 +33,7 @@
     **Pre-conditions:** Site is open on the homepage
     **Test Data:** N/A
     **Steps:** i. Click on the "Contact" tab
-    **Expected Result:** user is redirected to a page section with the title "Send Us a Message"
+    **Expected Result:** user is redirected to a page section with the  "Send Us a Message"
 
 6. **TC - 06: Navigate to the rooms section of the website**
     **Linked Story:** Story 1, Criterion 6
@@ -45,6 +45,79 @@
 7. **TC - 07: Check available rooms where start date > end date**
     **Linked Story:** Story 2. Criterion 1
     **Pre-conditions:** Site is open on the homepage
+    **Test Data:** start date -  20/11/2026, end date - 30/11/2026
+    **Test Steps:** i. Click on the "booking" tab
+                    ii. scroll up and select dates as stated in test data
+                    iii. click on "Check Availability" button
+    **Expected Result:** user should be redirected to only rooms available available during the selected dates
+
+8.  **TC - 08: Check available rooms where start date < end date**
+    **Linked Story:** Story 2. Criterion 1
+    **Pre-conditions:** Site is open on the homepage
+    **Test Data:** start date -  30/12/2026, end date - 20/11/2026
+    **Test Steps:** i. Click on the "booking" tab
+                    ii. scroll up and select dates as stated in test data
+                    iii. click on "Check Availability" button
+    **Expected Result:** user should recieve a validation errorr stating the start date is > end date
+
+9.  **TC - 09: Send message with only mandatory input fields filled with valid data**
+    **Linked Story:** Story 3, Criterion 1
+    **Pre-conditions:** Site is open on the homepage
+    **Test Data:**  -
+    **Test Steps:** i. Click on the "Contact"
+                    ii. Fill the mandatory fields with valid data
+                    iii. click on "Submit" button
+    **Expected Result:** user should get a display message confirming delivery of message. it should b in the format of:
+                        Thank you for getting in touch with us {{user's first name}}
+                        We'll get back to you about
+                        {{Subject}}
+                        as soon as possible
+
+10. **TC - 10: Send message with only mandatory fields left empty**
+    **Linked Story:** Story 3,Criterion 1
+    **Pre-conditions:** Site is open on the homepage
+    **Test Data:** - 
+    **Test Steps:** i. Click on the "Contact"
+                    ii. Fill all other input fields aside mandatory/required fields
+                    iii. click on the "Submit" button
+    **Expected Result:** an error message in red and bolded detailing fields needed to be field is displayed
+                
+11. **TC - 11: Send message with all input fields empty**
+    **Linked Story:** Story 3,Criterion 2
+    **Pre-conditions:** Site is open on the homepage
+    **Test Data:** - 
+    **Test Steps:** i. Click on the "Contact"
+                    ii. leave all input fields empty
+                    iii. click on the "Submit" button
+    **Expected Result:** an error message in red and bolded detailing fields needed to be field is displayed
+
+12.  **TC - 12: Message sent by user appears in admin site**
+    **Linked Story:** Story 3,Criterion 3
+    **Pre-conditions:** Site is open on the homepage, a user has sent a message to the hotel
+    **Test Data:** username - admin, password - password
+    **Test Steps:** i. Click on the "Admin" tab
+                    ii. fill the input fields with the credentials provided and click  on the "Login" button
+                    iii. on the admin site, click on the "Messages" tab
+                    iv. Click on the messaging bearing the name and Subject of message sent
+    **Expected Result:** a modal form bearing all details of message sent should pop-up. details are: name, phone, email, subject, message
+
+13. **TC - 13: Redirection to confirmation page upon booking**
+    **Linked Story:** Story 4,Criterion 1
+    **Pre-conditions:** Site is open on the homepage
+    **Test Data:** - 
+    **Test Steps:** i. Click on the "Contact"
+                    ii. leave all input fields empty
+                    iii. click on the "Submit" button
+    **Expected Result:** an error message in red and bolded detailing fields needed to be field is displayed
+
+14. **TC - 14: Send message with all input fields empty**
+    **Linked Story:** Story 3,Criterion 2
+    **Pre-conditions:** Site is open on the homepage
+    **Test Data:** - 
+    **Test Steps:** i. Click on the "Contact"
+                    ii. leave all input fields empty
+                    iii. click on the "Submit" button
+    **Expected Result:** an error message in red and bolded detailing fields needed to be field is displayed
 
 
 
