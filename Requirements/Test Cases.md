@@ -105,19 +105,45 @@
     **Linked Story:** Story 4,Criterion 1
     **Pre-conditions:** Site is open on the homepage
     **Test Data:** - 
-    **Test Steps:** i. Click on the "Contact"
-                    ii. leave all input fields empty
-                    iii. click on the "Submit" button
-    **Expected Result:** an error message in red and bolded detailing fields needed to be field is displayed
+    **Test Steps:** i. Click on the "Booking"
+                    ii. Click on "Book Now" on any available room
+    **Expected Result:** User should be redirected to a confirmation page
 
-14. **TC - 14: Send message with all input fields empty**
-    **Linked Story:** Story 3,Criterion 2
+14. **TC - 14: Confirm Booking with valid data**
+    **Linked Story:** Story 4,Criterion 4
     **Pre-conditions:** Site is open on the homepage
-    **Test Data:** - 
-    **Test Steps:** i. Click on the "Contact"
-                    ii. leave all input fields empty
-                    iii. click on the "Submit" button
-    **Expected Result:** an error message in red and bolded detailing fields needed to be field is displayed
+    **Test Data:** first name - Sherif Deen, Last name - Ayuba telephone - +233241974530, ayubasherifdeen@gmail.com
+    **Test Steps:** i. Click on the "Booking"
+                    ii. Click on "Book Now" on any available room
+                    iii. Click on the reserve now button
+                    iii. Fill input fields with test data
+                    iv. Click on reserve now button
 
+    **Expected Result:** a confirmation message in the following format should appear: Booking Confirmed 
+        Your booking has been confirmed for the folloing dates
+        {{Start date}} {{end date}}
 
+15. **TC - 15: Book with invalid data inputs**
+    **Linked Story:** Story 4,Criterion 6
+    **Pre-conditions:** Site is open on the homepage
+    **Test Data:** first name - Sherif Deen, Last name - Ayuba,telephone - +23324197453, ayubasherifdeen
+    **Test Steps:** i. Click on the "Booking"
+                    ii. Click on "Book Now" on any available room
+                    iii. Click on the reserve now button
+                    iii. Fill input fields with test data
+                    iv. Click on reserve now button
 
+    **Expected Result:** a red and bold text should appear, detailing the erorrs
+
+16. **TC - 15: Check the recording and existence of the successful booking on admin site**
+    **Linked Story:** Story 4,Criterion 5
+    **Pre-conditions:** Site is open on the homepage
+    **Test Data:** username - admin, password - password
+    **Test Steps:** i. Click on the "Admin"
+                    ii. Fill the input data with the test data
+                    iii. Click on the login button
+                    iii. Click on the report tab
+                    iv. Click on reserve now button
+
+    **Expected Result:** i.upon clicking report, user will be redirected to a calender
+                         ii. 

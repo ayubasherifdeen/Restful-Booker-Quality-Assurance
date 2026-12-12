@@ -43,13 +43,20 @@ i. Should the system show an error when start date selected > end date? What err
 
     **Acceptance Criteria**
     i. Given that i have selected valid availability dates, when i click on "Book now" i should be redirected to confirmation page.
-    ii. Given that i have been redirected to a confirmation page, when i click on "Confirm" a success message should appear to confirm success
+    ii. Given that i have been redirected to a confirmation page, when i click on "Reserve Now" button, a form should display. The form should should contain the following fields: first name, last name, telephone, email; all should be required fields
+    iii. Given that i have left any or all fields empty, whem i click on "Reserve Now" button, a red and bold text should appear, detailing the erorrs
+    iv.  Given that i have filled the input fields, when i click on "Reserve Now" button, a confirmation message in the following format should appear: Booking Confirmed 
+        Your booking has been confirmed for the folloing dates
+        {{Start date}} {{end date}}
+    v. Given that i have successfully booked a room, when i check on the admin site, the reserved room, along with date and bookers details should be recorded
+    vi. Given that i have field one or multiple input fields with invalid data, it should be validated and errors detailed in red bolded text
 
     **Open questions**
     i. What information should the confirmation page contain
     ii. What is the definition of success
     iii. Should the success message be sent through other channels(sms, email)
     iv. What happens when the number of people confirming room reservation > the rooms available? eg, what happens when three people confirm booking for two rooms at the same time?
+    v. What format is allowed(or not) for the telephone field
 
 5. As an admin,i want to be able to log into the admin site so i can monitor and modify hotel activities
     **Acceptance Criteria**
