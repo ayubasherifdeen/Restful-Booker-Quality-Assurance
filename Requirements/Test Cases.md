@@ -135,15 +135,43 @@
 
     **Expected Result:** a red and bold text should appear, detailing the erorrs
 
-16. **TC - 15: Check the recording and existence of the successful booking on admin site**
+16. **TC - 16: Check the recording and existence of the successful booking on admin site**
     **Linked Story:** Story 4,Criterion 5
-    **Pre-conditions:** Site is open on the homepage
+    **Pre-conditions:** a reservation has already been made by user and admin is on admin login page
     **Test Data:** username - admin, password - password
     **Test Steps:** i. Click on the "Admin"
                     ii. Fill the input data with the test data
                     iii. Click on the login button
                     iii. Click on the report tab
-                    iv. Click on reserve now button
-
+                   
     **Expected Result:** i.upon clicking report, user will be redirected to a calender
-                         ii. 
+                         ii. Dates reserved are marked by deep blue background colours with name of booker and rooms in white text
+
+17. **TC - 17: Confirm Booking with valid data**
+    **Linked Story:** Story 4,Criterion 3
+    **Pre-conditions:** Site is open on the homepage
+    **Test Data:** first name - Sherif Deen, Last name - Ayuba telephone - +233241974530, ayubasherifdeen@gmail.com
+    **Test Steps:** i. Click on the "Booking"
+                    ii. Click on "Book Now" on any available room
+                    iii. Click on the reserve now button
+                    iii. Fill input fields with test data and leave one or multiple fields empty
+                    iv. Click on reserve now button
+    **Expected Result:** a red and bold text should appear, detailing the erorrs
+
+18. **TC - 18: Log into admin site**
+    **Linked Story:** Story 5,Criterion 2
+    **Pre-conditions:** Site is open on the homepage
+    **Test Data:** username -admin, password - password
+    **Test Steps:** i. Click on the "Admin" tab
+                    ii. Fill input fields with test data(valid credentials)
+                    iii. Click on the login button
+    **Expected Result:** user should be redirected to admin site
+
+19. **TC - 18: Log into admin site**
+    **Linked Story:** Story 5,Criterion 2
+    **Pre-conditions:** Site is open on the homepage
+    **Test Data:** username -admn, password - passwor
+    **Test Steps:** i. Click on the "Admin" tab
+                    ii. Fill input fields with test data(valid credentials)
+                    iii. Click on the login button
+    **Expected Result:** user should be redirected to admin site
