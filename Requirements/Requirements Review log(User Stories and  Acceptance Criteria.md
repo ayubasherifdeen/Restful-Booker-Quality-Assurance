@@ -71,27 +71,35 @@ i. Should the system show an error when start date selected > end date? What err
 6. As an admin, i want to receive messages sent by visitors and guests so i can view messages sent by them.
     **Acceptance Criteria**
     i. Given i have logged into the admin site, when i click on the messaes tab, i should be redirected to the messages page
-    ii.Given i am on the messages page, when i click on a message, i should be redirected to the page containing the full details of the message
-
+    ii.Given i am on the messages page, when i click on a message, a modal form should pop-up, containing the messages full details
     **Open questions**
     i. Should the admin be able to view the entire message and not just the sender and subject?
 
 7. As an admin, i want to be able to be able to create rooms so i can add more rooms/services to what we already provide
     **Acceptance Criteria**
     i. Given that i have logged into the admin site, when i click on the Rooms tab, i should be redirected to the rooms page.
-    ii. Given that i am on the rooms page, when i fill the room fields and click create, then a new room is added
+    ii. Given that i am on the rooms page, when i fill the room fields with valid credentials and click create, then a new room is added
 
     **Open questions**
     i. What input fields exactly should be field?
     ii. Should all be mandatory? which ones should be mandatory?
-    iii. What error handlind and validations should be made and considered?
+    iii. What error handling and validations should be made and considered?
+    iv.  Should it possible to create a new room with the same number as an already existing room number? if no, how should it be handled
+    
+8. As an admin, i want to be able to delete rooms so guests wont see rooms that are out of service
+    **Acceptance Criteria**
+    i. Given that i am on the rooms page, when i click on the "x" button of any room, the said room should be removed
 
-8. As an admin, i want to be able to modify already existing rooms so i can make to the information of the rooms on the website as required
+    **Open questions**
+    i. Should the room be removed entirely or it should simply be disabled?
+
+9. As an admin, i want to be able to modify already existing rooms so i can make changes to the information of the rooms on the website as required
     **Acceptance Criteria**
     i. Given i am on the rooms page, when i click on an any room, i should be redirected to a page that details the room.
     ii. Given i am on the room details page, i should see the room number, amenities available, price, bookings and reservations details.
+    iii. Given that i am on the room details page, when i modify any detail and click update, the details should reflect the change
 
-9. As an admin, i want to be able to recieve information of booked dates so i can see and monitor days with booked rooms and the people booking them
+10. As an admin, i want to be able to recieve information of booked dates so i can see and monitor days with booked rooms and the people booking them
     **Acceptance Criteria**
     i. Given that i am on the admin site, when i click on the Reports tab, i should be redirected to a calender like page with dates booked indicated
     ii. Given that i am on the reports page of the admin site, the date should contain both the name of the guest as well as as room booked/reserved for said dates

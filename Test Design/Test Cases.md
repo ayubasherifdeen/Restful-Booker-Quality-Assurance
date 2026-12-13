@@ -28,7 +28,7 @@
     **Steps:** i. Click on the "Location" tab
     **Expected Result:** user is redirected to the location section of the site that details the location, address and contact of the hotel
 
-5. **TC - 05: Navigate to the rooms section of the website**
+5. **TC - 05: Navigate to the Contacts section of the website**
     **Linked Story:** Story 1, Criterion 5
     **Pre-conditions:** Site is open on the homepage
     **Test Data:** N/A
@@ -42,7 +42,7 @@
     **Steps:** i. Click on the "Admin" tab
     **Expected Result:** user is redirected to the admin log in page
 
-7. **TC - 07: Check available rooms where start date > end date**
+7. **TC - 07: Check available rooms where start date < end date**
     **Linked Story:** Story 2. Criterion 1
     **Pre-conditions:** Site is open on the homepage
     **Test Data:** start date -  20/11/2026, end date - 30/11/2026
@@ -51,7 +51,7 @@
                     iii. click on "Check Availability" button
     **Expected Result:** user should be redirected to only rooms available available during the selected dates
 
-8.  **TC - 08: Check available rooms where start date < end date**
+8.  **TC - 08: Check available rooms where start date > end date**
     **Linked Story:** Story 2. Criterion 1
     **Pre-conditions:** Site is open on the homepage
     **Test Data:** start date -  30/12/2026, end date - 20/11/2026
@@ -74,7 +74,7 @@
                         as soon as possible
 
 10. **TC - 10: Send message with only mandatory fields left empty**
-    **Linked Story:** Story 3,Criterion 1
+    **Linked Story:** Story 3,Criterion 2
     **Pre-conditions:** Site is open on the homepage
     **Test Data:** - 
     **Test Steps:** i. Click on the "Contact"
@@ -147,7 +147,7 @@
     **Expected Result:** i.upon clicking report, user will be redirected to a calender
                          ii. Dates reserved are marked by deep blue background colours with name of booker and rooms in white text
 
-17. **TC - 17: Confirm Booking with valid data**
+17. **TC - 17: Confirm Booking with one or more empty input fields**
     **Linked Story:** Story 4,Criterion 3
     **Pre-conditions:** Site is open on the homepage
     **Test Data:** first name - Sherif Deen, Last name - Ayuba telephone - +233241974530, ayubasherifdeen@gmail.com
@@ -158,7 +158,7 @@
                     iv. Click on reserve now button
     **Expected Result:** a red and bold text should appear, detailing the erorrs
 
-18. **TC - 18: Log into admin site**
+18. **TC - 18: Log into admin site with valid credentials**
     **Linked Story:** Story 5,Criterion 2
     **Pre-conditions:** Site is open on the homepage
     **Test Data:** username -admin, password - password
@@ -167,11 +167,132 @@
                     iii. Click on the login button
     **Expected Result:** user should be redirected to admin site
 
-19. **TC - 18: Log into admin site**
-    **Linked Story:** Story 5,Criterion 2
+19. **TC - 19: Log into admin site with invalid credentials**
+    **Linked Story:** Story 5,Criterion 3
     **Pre-conditions:** Site is open on the homepage
     **Test Data:** username -admn, password - passwor
     **Test Steps:** i. Click on the "Admin" tab
                     ii. Fill input fields with test data(valid credentials)
                     iii. Click on the login button
-    **Expected Result:** user should be redirected to admin site
+    **Expected Result:** a red bolded text in red rectangle should appear about the input fields bearing the text: "Invalid Credentials"
+
+20. **TC - 20: Redirection to messages on admin site**
+    **Linked Story:** Story 6,Criterion 1
+    **Pre-conditions:** Site is open on the homepage
+    **Test Data:** username -admin, password - password
+    **Test Steps:** i. Click on the "Admin" tab
+                    ii. Fill input fields with test data(valid credentials)
+                    iii. Click on the login button
+                    iv. Click on the messages tab on the navbar
+    **Expected Result:**user should be redirected to the messages page
+
+21. **TC - 21: Open message to view full details**
+    **Linked Story:** Story 6,Criterion 2
+    **Pre-conditions:** Site is open on the homepage
+    **Test Data:** username -admin, password - password
+    **Test Steps:** i. Click on the "Admin" tab
+                    ii. Fill input fields with test data(valid credentials)
+                    iii. Click on the login button
+                    iv. Click on the messages tab on the navbar
+                    v. Click on any availble message
+    **Expected Result:**a modal form should pop up, containing full message details
+
+22. **TC - 22: Redirection to Rooms page on admin site**
+    **Linked Story:** Story 7,Criterion 1
+    **Pre-conditions:** Site is open on the homepage
+    **Test Data:** username -admin, password - password
+    **Test Steps:** i. Click on the "Admin" tab
+                    ii. Fill input fields with test data(valid credentials)
+                    iii. Click on the login button
+                    iv. Click on the Rooms tab on the navbar
+    **Expected Result:**user should be redirected to the Rooms page
+
+23. **TC - 23: Create new room with valid inputs**
+    **Linked Story:** Story 7,Criterion 2
+    **Pre-conditions:** Site is open on the homepage
+    **Test Data:** username -admin, password - password, room # - 104/130, type - family, accessible - true, romm details - select all price-250
+    **Test Steps:** i. Click on the "Admin" tab
+                    ii. Fill input fields with test data(valid credentials)
+                    iii. Click on the login button
+                    iv. Click on the Rooms tab on the navbar
+                    v. fill the input fields with their related data in the test data
+                    vi click on the create button
+    **Expected Result:**1. Room should be added to the available room on the rooms page
+                        2. Rooms should be available on front page(guest site)
+    
+24. **TC - 24: Create new room with invalid inputs**
+    **Linked Story:** Story 7,Criterion 2
+    **Pre-conditions:** Site is open on the homepage
+    **Test Data:** username -admin, password - password, room # - -104/-130/1000000, type - family, accessible - true, room details - select all price - 0/-1/1000000
+    **Test Steps:** i. Click on the "Admin" tab
+                    ii. Fill input fields with test data(valid credentials)
+                    iii. Click on the login button
+                    iv. Click on the Rooms tab on the navbar
+                    v. fill the input fields with their related data in the test data
+                    vi click on the create button
+    **Expected Result:**1. Room should not be added to the available room on the rooms page
+                        2. Validation error in red and bolded text stating "Failed to create room" should appear
+
+25. **TC - 25: Create new room with empty input fields**
+    **Linked Story:** Story 7,Criterion 2
+    **Pre-conditions:** Site is open on the homepage
+    **Test Data:** username -admin, password - password
+    **Test Steps:** i. Click on the "Admin" tab
+                    ii. Fill input fields with test data(valid credentials)
+                    iii. Click on the login button
+                    iv. Click on the Rooms tab on the navbar
+                    v. leave input fields empty
+                    vi click on the create button
+    **Expected Result:**1. Room should not be added to the available room on the rooms page
+                        2. Validation error in red and bolded text stating "Failed to create room" should appear
+
+26. **TC - 26: Redirect to details page of already existing rooms**
+    **Linked Story:** Story 9,Criterion 1
+    **Pre-conditions:** Site is open on the homepage
+    **Test Data:** username -admin, password - password
+    **Test Steps:** i. Click on the "Admin" tab
+                    ii. Fill input fields with test data(valid credentials)
+                    iii. Click on the login button
+                    iv. Click on the Rooms tab on the navbar
+                    v. click on any room
+    **Expected Result:**user should be redirected to page that contains full details of room
+
+27. **TC - 27: Checking for room details**
+    **Linked Story:** Story 9,Criterion 2
+    **Pre-conditions:** Site is open on the homepage
+    **Test Data:** username -admin, password - password
+    **Test Steps:** i. Click on the "Admin" tab
+                    ii. Fill input fields with test data(valid credentials)
+                    iii. Click on the login button
+                    iv. Click on the Rooms tab on the navbar
+                    v. click on any room
+    **Expected Result:**user should see the room number, amenities available, price, bookings and reservations details.
+
+28. **TC - 28: Delete already existing room**
+    **Linked Story:** Story 8,Criterion 1
+    **Pre-conditions:** Site is open on the homepage
+    **Test Data:** username -admin, password - password
+    **Test Steps:** i. Click on the "Admin" tab
+                    ii. Fill input fields with test data(valid credentials)
+                    iii. Click on the login button
+                    iv. Click on the Rooms tab on the navbar
+                    v. click on THE "X" on of any room
+    **Expected Result:**the said room should be removed from both admin site and front page
+
+29. **TC - 29: Modify room details with valid inputs**
+    **Linked Story:** Story 9,Criterion 3
+    **Pre-conditions:** Site is open and user is logged into admin site
+    **Test Data:** *field to change*         *New Value*
+                     1. Room                    108
+                     2. Accessible              switch to alternative
+                     3. features                tick or untick any items(s)
+                     4. Room price                300
+                     5. Description             
+    **Test Steps:** i. change only field named in the test data
+                    ii. click on the update button
+                    iii. Check the details
+                    iv. put the value back to its original before the change
+    **Expected Result:** 1. Room shows 300
+                         2. Details shows new settings
+                         3. Features shows ticked items
+                         4. Price shows 400
