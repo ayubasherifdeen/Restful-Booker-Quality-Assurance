@@ -287,7 +287,7 @@
                      2. Accessible              switch to alternative
                      3. features                tick or untick any items(s)
                      4. Room price                300
-                     5. Description             
+                     5. Description             this room is very spacious and with its many features, will definitely meet your needs
     **Test Steps:** i. change only field named in the test data
                     ii. click on the update button
                     iii. Check the details
@@ -296,3 +296,4 @@
                          2. Details shows new settings
                          3. Features shows ticked items
                          4. Price shows 400
+                         5. descriptions shows as is in the test data
