@@ -6,6 +6,7 @@
     **Test Data:** N/A
     **Steps:** i. Click on the "Rooms" tab
     **Expected Result:** user is redirected to a page section with the  "Our Rooms"
+    **Actual Result:** Pass
 
 2. **TC - 02: Navigate to the Booking section of the website**
     **Linked Story:** Story 1, Criterion 2
@@ -13,6 +14,7 @@
     **Test Data:** N/A
     **Steps:** i. Click on the "Booking" tab
     **Expected Result:** user is redirected to "Check availability" button
+    **Actual Result:** Pass
 
 3. **TC - 03: Navigate to the amenities section of the website**
     **Linked Story:** Story 1, Criterion 3
@@ -20,6 +22,7 @@
     **Test Data:** N/A
     **Steps:** i. Click on the "Amenities" tab
     **Expected Result:** user is redirected to the amenities section of the site
+    **Actual Result:**
 
 4.  **TC - 04: Navigate to the location section of the website**
     **Linked Story:** Story 1, Criterion 4
@@ -27,6 +30,7 @@
     **Test Data:** N/A
     **Steps:** i. Click on the "Location" tab
     **Expected Result:** user is redirected to the location section of the site that details the location, address and contact of the hotel
+    **Actual Result:**
 
 5. **TC - 05: Navigate to the Contacts section of the website**
     **Linked Story:** Story 1, Criterion 5
@@ -34,6 +38,7 @@
     **Test Data:** N/A
     **Steps:** i. Click on the "Contact" tab
     **Expected Result:** user is redirected to a page section with the  "Send Us a Message"
+    **Actual Result:**
 
 6. **TC - 06: Navigate to the rooms section of the website**
     **Linked Story:** Story 1, Criterion 6
@@ -41,6 +46,7 @@
     **Test Data:** N/A
     **Steps:** i. Click on the "Admin" tab
     **Expected Result:** user is redirected to the admin log in page
+    **Actual Result:**
 
 7. **TC - 07: Check available rooms where start date < end date**
     **Linked Story:** Story 2. Criterion 1
@@ -50,6 +56,7 @@
                     ii. scroll up and select dates as stated in test data
                     iii. click on "Check Availability" button
     **Expected Result:** user should be redirected to only rooms available available during the selected dates
+    **Actual Result:**
 
 8.  **TC - 08: Check available rooms where start date > end date**
     **Linked Story:** Story 2. Criterion 1
@@ -59,6 +66,7 @@
                     ii. scroll up and select dates as stated in test data
                     iii. click on "Check Availability" button
     **Expected Result:** user should recieve a validation errorr stating the start date is > end date
+    **Actual Result:**
 
 9.  **TC - 09: Send message with only mandatory input fields filled with valid data**
     **Linked Story:** Story 3, Criterion 1
@@ -72,6 +80,7 @@
                         We'll get back to you about
                         {{Subject}}
                         as soon as possible
+    **Actual Result:**
 
 10. **TC - 10: Send message with only mandatory fields left empty**
     **Linked Story:** Story 3,Criterion 2
@@ -81,6 +90,7 @@
                     ii. Fill all other input fields aside mandatory/required fields
                     iii. click on the "Submit" button
     **Expected Result:** an error message in red and bolded detailing fields needed to be field is displayed
+    **Actual Result:**
                 
 11. **TC - 11: Send message with all input fields empty**
     **Linked Story:** Story 3,Criterion 2
@@ -90,6 +100,7 @@
                     ii. leave all input fields empty
                     iii. click on the "Submit" button
     **Expected Result:** an error message in red and bolded detailing fields needed to be field is displayed
+    **Actual Result:**
 
 12.  **TC - 12: Message sent by user appears in admin site**
     **Linked Story:** Story 3,Criterion 3
@@ -100,6 +111,7 @@
                     iii. on the admin site, click on the "Messages" tab
                     iv. Click on the messaging bearing the name and Subject of message sent
     **Expected Result:** a modal form bearing all details of message sent should pop-up. details are: name, phone, email, subject, message
+    **Actual Result:**
 
 13. **TC - 13: Redirection to confirmation page upon booking**
     **Linked Story:** Story 4,Criterion 1
@@ -108,6 +120,7 @@
     **Test Steps:** i. Click on the "Booking"
                     ii. Click on "Book Now" on any available room
     **Expected Result:** User should be redirected to a confirmation page
+    **Actual Result:**
 
 14. **TC - 14: Confirm Booking with valid data**
     **Linked Story:** Story 4,Criterion 4
@@ -118,10 +131,10 @@
                     iii. Click on the reserve now button
                     iii. Fill input fields with test data
                     iv. Click on reserve now button
-
     **Expected Result:** a confirmation message in the following format should appear: Booking Confirmed 
         Your booking has been confirmed for the folloing dates
         {{Start date}} {{end date}}
+    **Actual Result:**
 
 15. **TC - 15: Book with invalid data inputs**
     **Linked Story:** Story 4,Criterion 6
@@ -132,8 +145,8 @@
                     iii. Click on the reserve now button
                     iii. Fill input fields with test data
                     iv. Click on reserve now button
-
     **Expected Result:** a red and bold text should appear, detailing the erorrs
+    **Actual Result:**
 
 16. **TC - 16: Check the recording and existence of the successful booking on admin site**
     **Linked Story:** Story 4,Criterion 5
@@ -146,6 +159,7 @@
                    
     **Expected Result:** i.upon clicking report, user will be redirected to a calender
                          ii. Dates reserved are marked by deep blue background colours with name of booker and rooms in white text
+    **Actual Result:**
 
 17. **TC - 17: Confirm Booking with one or more empty input fields**
     **Linked Story:** Story 4,Criterion 3
@@ -157,6 +171,7 @@
                     iii. Fill input fields with test data and leave one or multiple fields empty
                     iv. Click on reserve now button
     **Expected Result:** a red and bold text should appear, detailing the erorrs
+    **Actual Result:**
 
 18. **TC - 18: Log into admin site with valid credentials**
     **Linked Story:** Story 5,Criterion 2
@@ -166,6 +181,7 @@
                     ii. Fill input fields with test data(valid credentials)
                     iii. Click on the login button
     **Expected Result:** user should be redirected to admin site
+    **Actual Result:**
 
 19. **TC - 19: Log into admin site with invalid credentials**
     **Linked Story:** Story 5,Criterion 3
@@ -175,6 +191,7 @@
                     ii. Fill input fields with test data(valid credentials)
                     iii. Click on the login button
     **Expected Result:** a red bolded text in red rectangle should appear about the input fields bearing the text: "Invalid Credentials"
+    **Actual Result:**
 
 20. **TC - 20: Redirection to messages on admin site**
     **Linked Story:** Story 6,Criterion 1
@@ -185,6 +202,7 @@
                     iii. Click on the login button
                     iv. Click on the messages tab on the navbar
     **Expected Result:**user should be redirected to the messages page
+    **Actual Result:**
 
 21. **TC - 21: Open message to view full details**
     **Linked Story:** Story 6,Criterion 2
@@ -196,6 +214,7 @@
                     iv. Click on the messages tab on the navbar
                     v. Click on any availble message
     **Expected Result:**a modal form should pop up, containing full message details
+    **Actual Result:**
 
 22. **TC - 22: Redirection to Rooms page on admin site**
     **Linked Story:** Story 7,Criterion 1
@@ -206,6 +225,7 @@
                     iii. Click on the login button
                     iv. Click on the Rooms tab on the navbar
     **Expected Result:**user should be redirected to the Rooms page
+    **Actual Result:**
 
 23. **TC - 23: Create new room with valid inputs**
     **Linked Story:** Story 7,Criterion 2
@@ -219,6 +239,7 @@
                     vi click on the create button
     **Expected Result:**1. Room should be added to the available room on the rooms page
                         2. Rooms should be available on front page(guest site)
+    **Actual Result:**
     
 24. **TC - 24: Create new room with invalid inputs**
     **Linked Story:** Story 7,Criterion 2
@@ -232,6 +253,7 @@
                     vi click on the create button
     **Expected Result:**1. Room should not be added to the available room on the rooms page
                         2. Validation error in red and bolded text stating "Failed to create room" should appear
+    **Actual Result:**
 
 25. **TC - 25: Create new room with empty input fields**
     **Linked Story:** Story 7,Criterion 2
@@ -245,6 +267,7 @@
                     vi click on the create button
     **Expected Result:**1. Room should not be added to the available room on the rooms page
                         2. Validation error in red and bolded text stating "Failed to create room" should appear
+    **Actual Result:**
 
 26. **TC - 26: Redirect to details page of already existing rooms**
     **Linked Story:** Story 9,Criterion 1
@@ -256,6 +279,7 @@
                     iv. Click on the Rooms tab on the navbar
                     v. click on any room
     **Expected Result:**user should be redirected to page that contains full details of room
+    **Actual Result:**
 
 27. **TC - 27: Checking for room details**
     **Linked Story:** Story 9,Criterion 2
@@ -267,6 +291,7 @@
                     iv. Click on the Rooms tab on the navbar
                     v. click on any room
     **Expected Result:**user should see the room number, amenities available, price, bookings and reservations details.
+    **Actual Result:**
 
 28. **TC - 28: Delete already existing room**
     **Linked Story:** Story 8,Criterion 1
@@ -278,6 +303,7 @@
                     iv. Click on the Rooms tab on the navbar
                     v. click on THE "X" on of any room
     **Expected Result:**the said room should be removed from both admin site and front page
+    **Actual Result:**
 
 29. **TC - 29: Modify room details with valid inputs**
     **Linked Story:** Story 9,Criterion 3
@@ -292,8 +318,9 @@
                     ii. click on the update button
                     iii. Check the details
                     iv. put the value back to its original before the change
-    **Expected Result:** 1. Room shows 300
+    **Expected Result:** 1. Room shows 108
                          2. Details shows new settings
                          3. Features shows ticked items
-                         4. Price shows 400
+                         4. Price shows 300
                          5. descriptions shows as is in the test data
+    **Actual Result:**
