@@ -88,7 +88,7 @@ i. Should the system show an error when start date selected > end date? What err
     
 8. As an admin, i want to be able to delete rooms so guests wont see rooms that are out of service
     **Acceptance Criteria**
-    i. Given that i am on the rooms page, when i click on the "x" button of any room, the said room should be removed
+    i. Given that i am on the rooms page, when i click on the "x" button of any room, the said room should be removed both from admin sitre and front page
 
     **Open questions**
     i. Should the room be removed entirely or it should simply be disabled?
